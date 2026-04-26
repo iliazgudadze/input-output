@@ -1,0 +1,5 @@
+<div *ngFor="let product of products" (click)="selectProduct(product)">
+  <img [src]="product.image" width="150">
+  <h2>{{product.name}}</h2>
+  <p>{{product.price}}$</p>
+</div>
